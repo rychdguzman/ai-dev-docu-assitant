@@ -1,0 +1,22 @@
+[project]
+name = "ai-dev-doc-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rychristdguzman", email = "rycdguzman@icloud.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.11",
+    "langchain-text-splitters>=1.2.0",
+]
+
+[project.scripts]
+ai-dev-doc-assistant = "ai_dev_doc_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
